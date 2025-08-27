@@ -1,0 +1,6 @@
+names:
+- Clover
+nc: 1
+path: /home/stipe-ml2/yolov8_training2/dataset
+train: images/train
+val: images/val
